@@ -1,0 +1,12 @@
+
+# Object files
+*.obj
+
+# OpenCV DLLs
+*.dll
+
+# Makefile (optional, remove if you want to track it)
+# Makefile
+
+# VS Code workspace settings (optional)
+.vscode/
