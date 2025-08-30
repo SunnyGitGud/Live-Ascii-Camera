@@ -21,6 +21,7 @@ The project includes a **Makefile** configured for Visual Studio's `cl` compiler
 
 1. Open a terminal in the project folder (Developer Command Prompt for VS recommended).  
 2. Build the project:
+<img width="1097" height="952" alt="image" src="https://github.com/user-attachments/assets/1ea4c7f9-b0cf-47dd-a702-c1c9d8cd507c" />
 
 ```bash
 nmake
